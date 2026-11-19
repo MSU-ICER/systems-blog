@@ -6,8 +6,8 @@
 </description>
     <link>http://blog.icer.msu.edu//</link>
     <atom:link href="http://blog.icer.msu.edu//feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 09 Nov 2026 19:07:39 +0000</pubDate>
-    <lastBuildDate>Mon, 09 Nov 2026 19:07:39 +0000</lastBuildDate>
+    <pubDate>Thu, 19 Nov 2026 16:07:48 +0000</pubDate>
+    <lastBuildDate>Thu, 19 Nov 2026 16:07:48 +0000</lastBuildDate>
     <generator>Jekyll v4.2.2</generator>
     
       <item>
@@ -200,16 +200,10 @@ We will continue monitoring the situation when the campus wired network is stabl
       </item>
     
       <item>
-        <title>Scavenger Queue Paused - UPDATED 10/21</title>
-        <description>&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt;: 10/21: Our software vendor has reproduced the issue and developed a patch. We will apply this patch once we complete internal testing.&lt;/p&gt;
+        <title>Scavenger Queue Issue - UPDATED 11/19</title>
+        <description>&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt;: 11/19 Our software vendor is currenlty testing a patch that will allow the scavenger queue to run without the current workaround.&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt;: 10/7: Some other types of job requests were found to still trigger this preemption issue. We have implemented a workaround to ensure scavenger jobs are preempted properly while we work with our software vendor to address the underlying issue.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;RESOLVED&lt;/strong&gt;: 9/22: The scavenger queue is back online. We identified the job requests that trigger the preemption issue and implemented scheduler logic to account for them.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;UPDATE&lt;/strong&gt;: 9/18: We are working with our software vendor to resolve this issue.&lt;/p&gt;
-
-&lt;p&gt;We have temporarily paused running jobs through the scavenger queue while we investigate a potential issue with job preemption. If you have any questions, &lt;a href=&quot;https://contact.icer.msu.edu/&quot;&gt;please contact us&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The scavenger queue is currently online with a workaround to mitigate the effects of a bug in the Slurm software that could prevent job preemption. If you have any questions, &lt;a href=&quot;https://contact.icer.msu.edu/&quot;&gt;please contact us&lt;/a&gt;.&lt;/p&gt;
 </description>
         <pubDate>Fri, 11 Sep 2026 11:00:00 +0000</pubDate>
         <link>http://blog.icer.msu.edu//maintenance/2026/09/11/Scavenger-Queue-Paused</link>

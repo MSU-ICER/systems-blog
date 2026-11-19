@@ -124,21 +124,15 @@
 				<div class="card mt-1 mb-3">
 					<div class="card-header">
 						<h2>
-							<a class="link" href="/maintenance/2026/09/11/Scavenger-Queue-Paused">Scavenger Queue Paused - UPDATED 10/21</a>
+							<a class="link" href="/maintenance/2026/09/11/Scavenger-Queue-Paused">Scavenger Queue Issue - UPDATED 11/19</a>
 						</h2>
 					</div>
 					<div class="card-body">
 						<p>
 						<small class="text-muted">Sep 11, 2026</small>
-							<p><strong>UPDATE</strong>: 10/21: Our software vendor has reproduced the issue and developed a patch. We will apply this patch once we complete internal testing.</p>
+							<p><strong>UPDATE</strong>: 11/19 Our software vendor is currenlty testing a patch that will allow the scavenger queue to run without the current workaround.</p>
 
-<p><strong>UPDATE</strong>: 10/7: Some other types of job requests were found to still trigger this preemption issue. We have implemented a workaround to ensure scavenger jobs are preempted properly while we work with our software vendor to address the underlying issue.</p>
-
-<p><strong>RESOLVED</strong>: 9/22: The scavenger queue is back online. We identified the job requests that trigger the preemption issue and implemented scheduler logic to account for them.</p>
-
-<p><strong>UPDATE</strong>: 9/18: We are working with our software vendor to resolve this issue.</p>
-
-<p>We have temporarily paused running jobs through the scavenger queue while we investigate a potential issue with job preemption. If you have any questions, <a href="https://contact.icer.msu.edu/">please contact us</a>.</p>
+<p>The scavenger queue is currently online with a workaround to mitigate the effects of a bug in the Slurm software that could prevent job preemption. If you have any questions, <a href="https://contact.icer.msu.edu/">please contact us</a>.</p>
 
 						</p>
 					</div>

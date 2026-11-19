@@ -6,8 +6,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Scavenger Queue Paused - UPDATED 10/21</title>
-  <meta name="description" content="UPDATE: 10/21: Our software vendor has reproduced the issue and developed a patch. We will apply this patch once we complete internal testing.UPDATE: 10/7: S...">
+  <title>Scavenger Queue Issue - UPDATED 11/19</title>
+  <meta name="description" content="UPDATE: 11/19 Our software vendor is currenlty testing a patch that will allow the scavenger queue to run without the current workaround.The scavenger queue ...">
 
   <!-- <link rel="stylesheet" href="/css/main.css"> -->
   <link rel="canonical" href="http://blog.icer.msu.edu//maintenance/2026/09/11/Scavenger-Queue-Paused">
@@ -80,7 +80,7 @@
 
 <div class="card">
 	<div class="card-header">
-		<h1 class="post-title" itemprop="name headline">Scavenger Queue Paused - UPDATED 10/21</h1>
+		<h1 class="post-title" itemprop="name headline">Scavenger Queue Issue - UPDATED 11/19</h1>
 	</div>
 	
 	<ul class="list-group list-group-flush" >
@@ -110,15 +110,9 @@
 	
 	<div class="card-body">
 	  <div class="post-content" itemprop="articleBody">
-		<p><strong>UPDATE</strong>: 10/21: Our software vendor has reproduced the issue and developed a patch. We will apply this patch once we complete internal testing.</p>
+		<p><strong>UPDATE</strong>: 11/19 Our software vendor is currenlty testing a patch that will allow the scavenger queue to run without the current workaround.</p>
 
-<p><strong>UPDATE</strong>: 10/7: Some other types of job requests were found to still trigger this preemption issue. We have implemented a workaround to ensure scavenger jobs are preempted properly while we work with our software vendor to address the underlying issue.</p>
-
-<p><strong>RESOLVED</strong>: 9/22: The scavenger queue is back online. We identified the job requests that trigger the preemption issue and implemented scheduler logic to account for them.</p>
-
-<p><strong>UPDATE</strong>: 9/18: We are working with our software vendor to resolve this issue.</p>
-
-<p>We have temporarily paused running jobs through the scavenger queue while we investigate a potential issue with job preemption. If you have any questions, <a href="https://contact.icer.msu.edu/">please contact us</a>.</p>
+<p>The scavenger queue is currently online with a workaround to mitigate the effects of a bug in the Slurm software that could prevent job preemption. If you have any questions, <a href="https://contact.icer.msu.edu/">please contact us</a>.</p>
 
 	  </div>
 	</div>
