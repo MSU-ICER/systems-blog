@@ -102,6 +102,44 @@
 				<div class="card mt-1 mb-3">
 					<div class="card-header">
 						<h2>
+							<a class="link" href="/maintenance/2026/11/26/software-stack-problems">Problems with module system on development nodes</a>
+						</h2>
+					</div>
+					<div class="card-body">
+						<p>
+						<small class="text-muted">Nov 26, 2026</small>
+							<p>There are currently issues loading software from the module system on development nodes. On login to any development nodes, you may receive a message like:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Lmod has detected the following error:  The following module(s) are unknown: "foss/2023a"
+
+Please check the spelling or version number. Also try "module spider ..."
+It is also possible your cache file is out-of-date; it may help to try:
+  $ module --ignore_cache load "foss/2023a"
+
+Also make sure that all modulefiles written in TCL start with the string #%Module
+</code></pre></div></div>
+
+<p>As a workaround, please start an <a href="https://docs.icer.msu.edu/Interactive_Job/#salloc-command">interactive job</a> using <code class="language-plaintext highlighter-rouge">salloc</code> (note that the <code class="language-plaintext highlighter-rouge">interact</code> command will not work, since it is part of the module system). For example, to start an interactive four hour job with eight CPUs and 16GB of memory, run</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>salloc --cpus-per-task=8 --mem=16GB --time=04:00:00
+</code></pre></div></div>
+
+<p>You can request other resources like GPUs or constrain to certain node types using standard SLURM <a href="https://docs.icer.msu.edu/List_of_Job_Specifications/">job specification</a> commands.</p>
+
+<p>ICER staff will investigate the original issue, but a resolution will be delayed due to the holiday.</p>
+
+						</p>
+					</div>
+				</div>
+			</div>
+		
+	
+		
+		
+			<div class="col-12">
+				<div class="card mt-1 mb-3">
+					<div class="card-header">
+						<h2>
 							<a class="link" href="/maintenance/2026/10/21/rolling-reboots">Rolling Reboots</a>
 						</h2>
 					</div>
