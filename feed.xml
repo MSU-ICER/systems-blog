@@ -6,13 +6,15 @@
 </description>
     <link>http://blog.icer.msu.edu//</link>
     <atom:link href="http://blog.icer.msu.edu//feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Thu, 26 Nov 2026 17:19:16 +0000</pubDate>
-    <lastBuildDate>Thu, 26 Nov 2026 17:19:16 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 15:23:00 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:23:00 +0000</lastBuildDate>
     <generator>Jekyll v4.2.2</generator>
     
       <item>
-        <title>Problems with module system on development nodes</title>
-        <description>&lt;p&gt;There are currently issues loading software from the module system on development nodes. On login to any development nodes, you may receive a message like:&lt;/p&gt;
+        <title>Problems with module system on development nodes - UPDATED</title>
+        <description>&lt;p&gt;UPDATE 11/30: This issue has been resolved on development nodes. However, group-restricted software (e.g., &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;ORCA&lt;/code&gt;) is still experiencing this issue on compute nodes. Our team is actively working on a resolution.&lt;/p&gt;
+
+&lt;p&gt;There are currently issues loading software from the module system on development nodes. On login to any development nodes, you may receive a message like:&lt;/p&gt;
 
 &lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;Lmod has detected the following error:  The following module(s) are unknown: &quot;foss/2023a&quot;
 
