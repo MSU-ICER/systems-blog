@@ -6,9 +6,43 @@
 </description>
     <link>http://blog.icer.msu.edu//</link>
     <atom:link href="http://blog.icer.msu.edu//feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 02 Dec 2026 14:35:26 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 14:35:26 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 19:00:09 +0000</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:00:09 +0000</lastBuildDate>
     <generator>Jekyll v4.2.2</generator>
+    
+      <item>
+        <title>HPCC Scheduled Maintenance</title>
+        <description>&lt;p&gt;The HPCC will be unavailable on Thursday, January 7th starting at 5AM for regularly scheduled maintenance. No jobs will run during this time.&lt;/p&gt;
+
+&lt;p&gt;Jobs that will not be completed before this date will not begin until after maintenance is complete. For example, if you submit a four day job three days before the maintenance outage, your job will be postponed and will not begin to run until after maintenance is completed.&lt;/p&gt;
+
+&lt;p&gt;If you have any questions, &lt;a href=&quot;https://contact.icer.msu.edu/&quot;&gt;please contact us&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+        <link>http://blog.icer.msu.edu//maintenance/2026/12/04/Winter-Maintenance</link>
+        <guid isPermaLink="true">http://blog.icer.msu.edu//maintenance/2026/12/04/Winter-Maintenance</guid>
+        
+        <category>open</category>
+        
+        
+        <category>maintenance</category>
+        
+      </item>
+    
+      <item>
+        <title>Annual Account Audit Process</title>
+        <description>&lt;p&gt;Starting in January 2027, ICER will begin our annual account audit process.  This requires every Principal Investigator (PI) to validate their Projects, Sponsored Users, and Research Outcomes.  This is required yearly for compliance with the University.  Detailed emails with instructions will be sent to batches of PIs over the month of January into February.&lt;/p&gt;
+</description>
+        <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+        <link>http://blog.icer.msu.edu//announcement/2026/12/04/Account-Audit-Process</link>
+        <guid isPermaLink="true">http://blog.icer.msu.edu//announcement/2026/12/04/Account-Audit-Process</guid>
+        
+        <category>open</category>
+        
+        
+        <category>announcement</category>
+        
+      </item>
     
       <item>
         <title>Problems with module system on development nodes - RESOLVED</title>
@@ -168,71 +202,6 @@ Also make sure that all modulefiles written in TCL start with the string #%Modul
         
         
         <category>announcement</category>
-        
-      </item>
-    
-      <item>
-        <title>MSU Network Errors - RESOLVED</title>
-        <description>&lt;p&gt;RESOLVED: ICER has recovered from the power outage and all systems should be online and accessible.&lt;/p&gt;
-
-&lt;p&gt;UPDATE: 4:30pm 9/21/2026&lt;br /&gt;
-The cluster is up and healthy.  Some hardware from the outage will require more attention but most everything is up.&lt;br /&gt;
-&lt;a href=&quot;https://contact.icer.msu.edu/&quot;&gt;Please contact us&lt;/a&gt; if you notice anything wrong.&lt;/p&gt;
-
-&lt;p&gt;UPDATE: 3:20pm 9/21/2026&lt;br /&gt;
-The amd24 cluster is available now&lt;/p&gt;
-
-&lt;p&gt;UPDATE: 3:00pm 9/21/2026&lt;br /&gt;
-The amd20 cluster is available now&lt;/p&gt;
-
-&lt;p&gt;UPDATE: 1:30pm 9/21/2026&lt;br /&gt;
-The intel18 cluster is available now&lt;/p&gt;
-
-&lt;p&gt;UPDATE: 11:30am 9/21/2026&lt;br /&gt;
-Gateways, OpenOnDemand, and Globus access are enabled.  Dev nodes are up.  Usage should be back to normal on those.  Continuing with the remaining cluster nodes.&lt;/p&gt;
-
-&lt;!--more--&gt;
-&lt;p&gt;UPDATE: 10:00am 9/21/2026&lt;br /&gt;
-MSU Power is now stable and ICER can begin the process of returning to normal.  We are currently in maintenance mode to test critical functions.  User access is blocked during testing.  Once we confirm internal stability, we will return the cluster back to production in sections starting with dev nodes.  We will provide updates as this happens.&lt;/p&gt;
-
-&lt;p&gt;UPDATE: 10:30am 9/20/2026&lt;br /&gt;
-As many of you know, the university experienced a widespread power outage that began last night. While power has largely been restored, there are significant ongoing challenges and ICER’s computing systems have been shut down in order to reduce power consumption and to avoid damaging equipment. We will resume normal operations as soon as possible; however, it is likely that this will not be until at least tomorrow (Monday, 9/21).&lt;/p&gt;
-
-&lt;p&gt;ICER is experiencing random errors due to a larger &lt;a href=&quot;https://servicestatus.msu.edu/incidents/947418&quot;&gt;MSU Network Issue&lt;/a&gt;.
-We will continue monitoring the situation when the campus wired network is stable again.&lt;/p&gt;
-
-</description>
-        <pubDate>Sat, 19 Sep 2026 16:00:00 +0000</pubDate>
-        <link>http://blog.icer.msu.edu//announcement/2026/09/19/Network_Errors</link>
-        <guid isPermaLink="true">http://blog.icer.msu.edu//announcement/2026/09/19/Network_Errors</guid>
-        
-        <category>resolved</category>
-        
-        
-        <category>announcement</category>
-        
-      </item>
-    
-      <item>
-        <title>Home Filesystem Maintenance Friday 09/18/26 - RESOLVED</title>
-        <description>&lt;p&gt;RESOLVED - The home filesystem maintenance is complete.&lt;/p&gt;
-
-&lt;p&gt;UPDATE - 10/27/26 - Our planned maintenance is complete. However, during maintenance a hardware component failed in the home filesystem cluster, and we are working with our vendor to replace this component as quickly as possible. There is no anticipated impact to users or workflows, and this blog post will be updated as soon as the hardware is replaced.&lt;/p&gt;
-
-&lt;p&gt;UPDATE - 10/15/26 - Home filesystem maintenance will continue Friday, 10/16/26, at 6AM. Following the 10/16/26 maintenance, one more maintenance task will be completed the week of 10/19/26. This blog will be updated again once all home filesystem maintenance is complete.&lt;/p&gt;
-
-&lt;p&gt;UPDATE - 9/23/26 - Some of the home filesystem maintenance was postponed and is scheduled to be completed the week of 9/28/26. This blog will be updated when the maintenance is complete.&lt;/p&gt;
-
-&lt;p&gt;On Friday, September 18th, a minor configuration change will be applied to the home file system. No outage or performance impacts are anticipated. This blog will be updated once the configuration change is complete.&lt;/p&gt;
-</description>
-        <pubDate>Tue, 15 Sep 2026 18:30:00 +0000</pubDate>
-        <link>http://blog.icer.msu.edu//maintenance/2026/09/15/home-filesystem-maintenance</link>
-        <guid isPermaLink="true">http://blog.icer.msu.edu//maintenance/2026/09/15/home-filesystem-maintenance</guid>
-        
-        <category>resolved</category>
-        
-        
-        <category>maintenance</category>
         
       </item>
     
